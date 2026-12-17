@@ -25,8 +25,8 @@ The final model achieves **97.25% test accuracy**, demonstrating the effectivene
 
 The project uses a dataset containing **825 logo images** belonging to two categories:
 
-- ❌ **Fake:** 550 images
-- ✅ **Genuine:** 275 images
+- **Fake:** 550 images
+- **Genuine:** 275 images
 
 Each record contains:
 - An image filename.
