@@ -7,7 +7,7 @@
 
 ---
 
-## 🔰 Overview
+## Overview
 
 This project is a **Deep Learning-based Fake vs. Real Logo Classification System** built using PyTorch and Convolutional Neural Networks (CNNs).
 
@@ -21,7 +21,7 @@ The final model achieves **97.25% test accuracy**, demonstrating the effectivene
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 The project uses a dataset containing **825 logo images** belonging to two categories:
 
@@ -33,7 +33,7 @@ Each record contains:
 - A brand name.
 - A classification label (Fake or Genuine).
 
-### 📊 Dataset Distribution
+### Dataset Distribution
 
 | Category | Number of Images |
 |---|---:|
@@ -54,7 +54,7 @@ The dataset is divided into training, validation, and testing subsets. The split
 
 ---
 
-## ⚙️ Installation & Requirements
+## Installation & Requirements
 
 The notebook was developed using Python and PyTorch in a Kaggle Notebook environment.
 
@@ -77,30 +77,30 @@ cd Fake-Real-Logo-Classification
 
 ---
 
-## 🧹 Data Preprocessing
+## Data Preprocessing
 
 Before training, the logo images undergo several preprocessing steps:
 
-1. ✅ **Dataset Loading**
+1. **Dataset Loading**
    - Load image metadata using Pandas.
    - Read image filenames, brand names, and labels from `file_mapping.csv`.
    - Inspect class distribution and brand representation.
 
-2. ✅ **Image Loading**
+2. **Image Loading**
    - Load images using PIL.
    - Convert images to RGB format.
 
-3. ✅ **Image Resizing**
+3. **Image Resizing**
    - Baseline model: Resize images to **128 × 128** pixels.
    - Improved model: Resize images to **224 × 224** pixels.
 
-4. ✅ **Tensor Conversion**
+4. **Tensor Conversion**
    - Convert images into PyTorch tensors.
    - Prepare labels as numerical values:
      - `0` → Fake
      - `1` → Genuine
 
-5. ✅ **Dataset Splitting**
+5. **Dataset Splitting**
    - Training set → 583 images.
    - Validation set → 60 images.
    - Test set → 182 images.
@@ -108,7 +108,7 @@ Before training, the logo images undergo several preprocessing steps:
 
 ---
 
-## 🧠 Model Training Steps
+## Model Training Steps
 
 The project implements two different training approaches using ResNet18.
 
@@ -158,9 +158,9 @@ The model is trained and evaluated using separate training, validation, and test
 
 To improve generalization and introduce additional image variations, the following augmentation techniques are applied to training images:
 
-- ✅ Random Horizontal Flip
-- ✅ Random Rotation (10 degrees)
-- ✅ Color Jitter (brightness, contrast, saturation, and hue adjustments)
+- Random Horizontal Flip
+- Random Rotation (10 degrees)
+- Color Jitter (brightness, contrast, saturation, and hue adjustments)
 
 Validation and test images are resized and converted to tensors without random augmentation.
 
@@ -178,7 +178,7 @@ During training:
 
 ---
 
-## 📊 Model Evaluation & Results
+## Model Evaluation & Results
 
 The final model is evaluated using the held-out test dataset.
 
@@ -193,7 +193,7 @@ The following evaluation metrics are calculated:
 ### Final Results
 
 <details>
-<summary>📈 Classification Report</summary>
+<summary> Classification Report</summary>
 
 | Class | Precision | Recall | F1-Score |
 |---|---:|---:|---:|
@@ -203,9 +203,9 @@ The following evaluation metrics are calculated:
 
 </details>
 
-- 🎯 **Test Accuracy:** 97.25%
-- 📉 **Test Loss:** Evaluated during final testing.
-- 🧪 **Test Samples:** 182
+- **Test Accuracy:** 97.25%
+- **Test Loss:** Evaluated during final testing.
+- **Test Samples:** 182
 
 ### Performance Comparison
 
@@ -216,7 +216,7 @@ The following evaluation metrics are calculated:
 
 The results demonstrate a significant improvement in classification performance through Transfer Learning.
 
-### 📉 Training Visualization
+### Training Visualization
 
 The notebook includes visualizations of:
 
@@ -227,7 +227,7 @@ The notebook includes visualizations of:
 
 ---
 
-## 🖼️ Example Predictions
+## Example Predictions
 
 The notebook includes a visualization function that selects random images from the test dataset and displays their actual and predicted labels.
 
@@ -240,7 +240,7 @@ This visualization provides an intuitive way to inspect the model's predictions 
 
 ---
 
-## 🧪 Technologies & Libraries
+## Technologies & Libraries
 
 The project is developed using the following technologies:
 
@@ -258,7 +258,7 @@ The project is developed using the following technologies:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Fake-Real-Logo-Classification/
@@ -270,50 +270,50 @@ Fake-Real-Logo-Classification/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 The notebook can be executed using Kaggle or a local Jupyter environment.
 
-1. ✅ Clone the repository:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/mbsoroush/Fake-Real-Logo-Classification.git
    ```
 
-2. ✅ Download the dataset and extract its contents.
+2. Download the dataset and extract its contents.
 
-3. ✅ Open `fake-real-logo-classification.ipynb`.
+3. Open `fake-real-logo-classification.ipynb`.
 
-4. ✅ Configure the dataset path and ensure `file_mapping.csv` is accessible.
+4. Configure the dataset path and ensure `file_mapping.csv` is accessible.
 
-5. ✅ Install the required dependencies.
+5. Install the required dependencies.
 
-6. ✅ Run the notebook cells sequentially to perform preprocessing, model training, and evaluation.
+6. Run the notebook cells sequentially to perform preprocessing, model training, and evaluation.
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 
 This project demonstrates the application of Deep Learning and Computer Vision techniques to **Fake vs. Real Logo Classification**.
 
 The main achievements include:
 
-1. ✅ **Binary Image Classification**
+1. **Binary Image Classification**
    - Developed a CNN-based classification system using ResNet18.
    - Classified brand logos into Fake and Genuine categories.
 
-2. ✅ **Transfer Learning**
+2. **Transfer Learning**
    - Compared training ResNet18 from scratch with ImageNet pretrained weights.
    - Improved test accuracy from **79.67% to 97.25%**.
 
-3. ✅ **Data Augmentation**
+3. **Data Augmentation**
    - Applied image transformations to improve model generalization.
 
-4. ✅ **Model Evaluation**
+4. **Model Evaluation**
    - Evaluated the final model using accuracy, precision, recall, F1-score, and confusion matrix.
    - Visualized model performance and sample predictions.
 
-5. 🔮 **Future Improvements**
+5. **Future Improvements**
    - Expand the dataset with more brands and logo variations.
    - Experiment with other CNN architectures and pretrained models.
    - Explore object detection approaches for identifying counterfeit logos in complex images.
@@ -321,14 +321,6 @@ The main achievements include:
 
 ---
 
-## ⚖️ License
+## License
 
-This project is licensed under the [Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/).
-
-You are free to share and redistribute this work for non-commercial purposes, provided that:
-
-- Appropriate credit is given to the original author.
-- A link to the license is provided.
-- Any modifications or changes are clearly indicated.
-- The work is not used for commercial purposes.
-- Modified versions are not distributed.
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See the [LICENSE](LICENSE) file for details.
